@@ -3,21 +3,18 @@
 <html lang="en">
 <head>
 <!-- WhatsApp preview -->
-<!-- WhatsApp preview -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="Preeti &amp; Aditya | Wedding Festivities">
-<meta property="og:description" content="Join us for Haldi, Ring Ceremony &amp; Sangeet and Wedding, 2–4 January 2027 in Hubli.">
-<meta property="og:image" content="https://preetisaditya.vercel.app/wedding.png">
-<meta property="og:image:secure_url" content="https://preetisaditya.vercel.app/wedding.png">
+<meta property="og:description" content="Join us for Ring Ceremony &amp; Sangeet and Wedding in January 2027.">
+<meta property="og:image" content="https://preetiwedsaditya.vercel.app/wedding.png">
 <meta property="og:image:type" content="image/png">
-<meta property="og:url" content="https://preetisaditya.vercel.app/">
+<meta property="og:url" content="https://preetiwedsaditya.vercel.app/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://preetisaditya.vercel.app/wedding.png">
 
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Preeti &amp; Aditya | Wedding Festivities</title>
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&amp;family=Cormorant+Garamond:wght@500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;family=Poppins:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&amp;family=Cormorant+Garamond:wght@500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;family=Poppins:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
 <style>
 * {
   margin: 0;
@@ -919,7 +916,7 @@ section {
    ========================================= */
 .event-container {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(1, minmax(0, 1fr));
   gap: 18px;
   margin-top: 24px;
   align-items: stretch;
@@ -1522,6 +1519,12 @@ footer h2,
   img { max-width: 100%; }
 }
 
+
+/* Highlight event date and time */
+.event-card .event-schedule { background: #fffaf0; border: 1px solid #c6a568; border-radius: 12px; padding: 7px 12px; max-width: 100%; box-sizing: border-box; margin: 5px auto; text-align: center; }
+.event-card .event-schedule .eyebrow { color: #68451f !important; font-weight: 700 !important; letter-spacing: 1px; margin: 0 0 3px; }
+.event-card .event-schedule .time, .event-card .event-schedule .wedding-muhurtham-badge { color: #68451f; font-family: "Poppins", sans-serif; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: 0.2px; margin: 0; font-size: 1.15rem; }
+.event-card .event-schedule .wedding-muhurtham-badge { background: transparent; border: 0; box-shadow: none; padding: 0; }
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&amp;family=Lora:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap">
 
@@ -1666,6 +1669,7 @@ footer h2,
 <h2 class="section-title">The Countdown</h2>
 <p class="eyebrow">Awaiting Our Forever</p>
 <div class="ornament-divider"><span>❖</span></div>
+<div id="journeyBegun" hidden style="text-align:center;color:#936b39;padding:16px 0;"><div>✦　♡　✦</div><h3 class="serif" style="font-size:clamp(24px,5vw,36px);margin:8px 0;">Beautiful Journey has begun</h3><p>Preeti &amp; Aditya</p><p>4 January 2027</p></div>
 <div class="countdown-grid">
 <div class="time-box"><strong id="days">00</strong><span>DAYS</span></div>
 <div class="time-box"><strong id="hours">00</strong><span>HRS</span></div>
@@ -1673,33 +1677,23 @@ footer h2,
 <div class="time-box"><strong id="seconds">00</strong><span>SEC</span></div>
 </div>
 </section>
-<!-- Itinerary Section: 2 Equal Pre-Wedding Cards + 1 Grand Full-Width Wedding Card -->
+<!-- Itinerary Section: 3 Equal Pre-Wedding Cards + 1 Grand Full-Width Wedding Card -->
 <section class="events fade-in">
 <h2 class="section-title">The Itinerary</h2>
-<p class="eyebrow">Three Moments · One Story</p>
+<p class="eyebrow">Two Moments · One Story</p>
 <div class="ornament-divider"><span>❖</span></div>
 <div class="event-container">
-<div class="event-flip"><div class="event-flip-inner"><div class="event-card event-haldi event-face event-front"><span class="event-icon">✧</span>
-<h3 class="serif">Haldi</h3><p class="event-rhyme">Aao jaldi,<br/>Lagane Preeti ko haldi,<br/>Kyun ki isko hai jaldi,<br/>Aditya ki dulhan banne ki!</p><button aria-expanded="false" class="flip-trigger" type="button">↻ Tap to reveal date &amp; venue</button></div><div aria-hidden="true" class="event-card event-haldi event-face event-back" inert="">
-<span class="event-icon">✧</span>
-<h3 class="serif">Haldi</h3>
-<p class="eyebrow">2 January 2027</p>
-<p class="time">11:00 AM</p>
-<p class="event-desc">A sunlit morning of turmeric traditions, laughter, and blessings to begin our journey.</p>
-<p class="event-location">Venue: <a href="https://share.google/wPc0cp7RbOLKIso4V" rel="noopener noreferrer" target="_blank">Shivgiri Social Club ↗</a></p>
-<button class="flip-trigger" type="button">↻ Flip back</button></div></div></div>
 <div class="event-flip"><div class="event-flip-inner"><div class="event-card event-engagement event-face event-front"><span class="event-icon">💍</span>
-<h3 class="serif">Ring Ceremony &amp; Sangeet</h3><p class="event-rhyme">Aao 3rd Jan ki raat,<br/>Preeti aur Aditya ke saath,<br/>Suron ki mehfil, thumkon ki barsaat,<br/>Aap bhi zaroor aana,<br/>Kyunki hone wali hai jashn ki raat!</p><button aria-expanded="false" class="flip-trigger" type="button">↻ Tap to reveal date &amp; venue</button></div><div aria-hidden="true" class="event-card event-engagement event-face event-back" inert="">
+<h3 class="serif">Ring Ceremony &amp; Sangeet</h3><p class="event-rhyme">Aao 3 Jan ki raat,<br/>Preeti aur Aditya ke saath,<br/>Suron ki mehfil, thumkon ki barsaat,<br/>Aap bhi zaroor aana,<br/>Kyunki hone wali hai jashn ki raat!</p><button aria-expanded="false" class="flip-trigger" type="button">↻ Tap to reveal date &amp; venue</button></div><div aria-hidden="true" class="event-card event-engagement event-face event-back" inert="">
 <span class="event-icon">💍</span>
 <h3 class="serif">Ring Ceremony &amp; Sangeet</h3>
-<p class="eyebrow">3 January 2027</p>
-<p class="time">7:00 PM</p>
+<div class="event-schedule"><p class="eyebrow">3 January 2027</p>
+<p class="time">6:00 PM</p></div>
 <p class="event-desc">An evening of exchanging rings, music, dance, and unforgettable memories at Vidyadhiraj Bhavan.</p>
 <p class="event-location">Venue: <a href="https://maps.app.goo.gl/SH4UoPt2A2vNcuCs5?g_st=ic" rel="noopener noreferrer" target="_blank">Vidyadhiraj Bhavan, Navanagar, Hubli ↗</a></p>
 <button class="flip-trigger" type="button">↻ Flip back</button></div></div></div>
-<!-- Grand Full-Width Wedding Card -->
 <div class="event-flip event-flip-wide"><div class="event-flip-inner"><div class="event-card event-wedding event-face event-front"><span class="event-icon">♡</span>
-<h3 class="serif">The Wedding Ceremony</h3><p class="event-rhyme">Aaiye 4th January ki subah,<br/>Baniye Preeti aur Aditya ki khushiyon ka hissa,<br/>Dijiye dono ko dher saara aashirvaad,<br/>Dekhiye GSB ki parampara aur reeti-rivaaz,<br/>Aapke aane se banega yeh din aur bhi khaas! ❤️</p><button aria-expanded="false" class="flip-trigger" type="button">↻ Tap to reveal date &amp; venue</button></div><div aria-hidden="true" class="event-card event-wedding event-face event-back" inert="">
+<h3 class="serif">The Wedding Ceremony</h3><p class="event-rhyme">Aaiye 4 January ki subah,<br/>Baniye Preeti aur Aditya ki khushiyon ka hissa,<br/>Dijiye dono ko dher saara aashirvaad,<br/>Dekhiye GSB ki parampara aur reeti-rivaaz,<br/>Aapke aane se banega yeh din aur bhi khaas! ❤️</p><button aria-expanded="false" class="flip-trigger" type="button">↻ Tap to reveal date &amp; venue</button></div><div aria-hidden="true" class="event-card event-wedding event-face event-back" inert="">
 <svg aria-hidden="true" class="wedding-corner-flourish tl" fill="none" viewBox="0 0 80 80">
 <path d="M10 70 C16 44, 34 26, 68 16" stroke="#c69f59" stroke-linecap="round" stroke-width="1.2"></path>
 <circle cx="26" cy="46" fill="#e8a5a7" fill-opacity="0.4" r="7" stroke="#b56c6e" stroke-width="0.8"></circle>
@@ -1712,14 +1706,12 @@ footer h2,
 </svg>
 <span class="event-icon">♡</span>
 <h3 class="serif">The Wedding Ceremony</h3>
-<p class="eyebrow" style="color: var(--text-main); font-weight: 500;">Monday · 4 January 2027</p>
+<div class="event-schedule"><p class="eyebrow" style="color: var(--text-main); font-weight: 500;">4 January 2027</p>
 <div class="wedding-muhurtham-badge">
 <span>✦</span> Muhurtham · 11:38 AM <span>✦</span>
-</div>
+</div></div>
 <p class="event-desc">Two souls, sacred vows, and a lifetime together amidst the blessings of family and loved ones at Vidyadhiraj Bhavan.</p>
 <p class="event-location">Venue: <a href="https://maps.app.goo.gl/SH4UoPt2A2vNcuCs5?g_st=ic" rel="noopener noreferrer" target="_blank">Vidyadhiraj Bhavan, Navanagar, Hubli ↗</a></p><button class="flip-trigger" type="button">↻ Flip back</button></div></div></div>
-<!-- Reception Card -->
-
 </div>
 </section>
 <!-- Venue Section -->
@@ -2124,7 +2116,10 @@ document.addEventListener("DOMContentLoaded", function () {
     if (!elements.days) return;
 
     if (difference <= 0) {
-      Object.values(elements).forEach((el) => (el.textContent = "00"));
+      document.querySelector(".countdown-grid").style.display = "none";
+      document.querySelector(".countdown .section-title").style.display = "none";
+      document.querySelector(".countdown .eyebrow").style.display = "none";
+      document.getElementById("journeyBegun").hidden = false;
       return;
     }
 
